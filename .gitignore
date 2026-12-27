@@ -1,0 +1,8 @@
+node_modules/
+
+*.log
+*.pdf
+!test.pdf
+
+.env
+
